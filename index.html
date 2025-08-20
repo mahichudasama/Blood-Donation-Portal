@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blood Donation Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; }
+    header { background: #dc3545; color: white; padding: 25px; text-align: center; }
+    .card { box-shadow: 0px 4px 8px rgba(0,0,0,0.1); border-radius: 12px; }
+    footer { background: #212529; color: white; padding: 15px; text-align: center; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🩸 Blood Donation Portal</h1>
+    <p>Save Life, Give Blood</p>
+    <p><b>Name:</b> Mahi Chudasama | <b>Enrollment:</b> 240905040020</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">BloodHub</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#donors">Donors</a></li>
+          <li class="nav-item"><a class="nav-link" href="#request">Request Blood</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about" class="container mt-5">
+    <h2 class="text-danger">About Us</h2>
+    <p>This portal connects blood donors with patients in need. By registering, you can help save lives by donating blood when required. Our mission is to ensure no one suffers due to lack of blood availability.</p>
+  </section>
+
+  <!-- Donors Section -->
+  <section id="donors" class="container mt-5">
+    <h2 class="text-danger">Registered Donors</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card p-3">
+          <h5>Rahul Sharma</h5>
+          <p>Blood Group: O+</p>
+          <p>Contact: 9876543210</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card p-3">
+          <h5>Pooja Patel</h5>
+          <p>Blood Group: A-</p>
+          <p>Contact: 9876501234</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request Blood Section -->
+  <section id="request" class="container mt-5">
+    <h2 class="text-danger">Request Blood</h2>
+    <form class="p-3 border rounded bg-white">
+      <div class="mb-3">
+        <label class="form-label">Patient Name</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Blood Group</label>
+        <select class="form-select" required>
+          <option>O+</option><option>O-</option><option>A+</option><option>A-</option>
+          <option>B+</option><option>B-</option><option>AB+</option><option>AB-</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Hospital / Location</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Contact No.</label>
+        <input type="number" class="form-control" required>
+      </div>
+      <button class="btn btn-danger">Submit Request</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container mt-5 mb-5">
+    <h2 class="text-danger">Contact Us</h2>
+    <p>Email: support@bloodhub.com | Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Blood Donation Portal | Made with ❤️</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
